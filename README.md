@@ -72,6 +72,7 @@ STORAGE_STRATEGY=memory
 ```bash
 npm run dev          # dev, auto-restarts on file changes
 npm run build && npm start   # build + run compiled JS
+npm test #for testing, currently only applied on two algorithms main due to time constraint
 
 ```
 
